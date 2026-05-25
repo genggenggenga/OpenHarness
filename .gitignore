@@ -35,3 +35,10 @@ react_tui_smoke.txt
 .DS_Store
 Thumbs.db
 uv.lock
+.ttadk/
+specs/doc_export/
+.claude/
+.mcp.json
+ai-plugin-lock.json
+ai-plugin.json
+
